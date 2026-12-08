@@ -1,0 +1,1 @@
+Place payload_train.csv, payload_test.csv and payload_full.csv here. See MANUAL, step 3.

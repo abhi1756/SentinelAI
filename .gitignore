@@ -1,55 +1,6 @@
-# Environment variables
-.env
-*.env.local
-
-# OS Specific
-.DS_Store
-Thumbs.db
-
-# IDE & Editors
-.idea/
-.vscode/
-*.iml
-*.swp
-*.swo
-
-# Node.js / Frontend
-node_modules/
-dist/
-build/
-.npm/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Java / Spring Boot
-target/
-*.class
-*.jar
-*.war
-.mvn/wrapper/maven-wrapper.jar
-
-# Python / ML Service
-__pycache__/
-*.py[cod]
-*$py.class
-venv/
 .venv/
-env/
-*.joblib
-*.pkl
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Logs & Database
-*.log
-data/
-postgres-data/
-
-# Environment files - never commit secrets
-.env.*
-!.env.example
-
-# Additional generated files
-.DS_Store
+__pycache__/
+*.pyc
+data/csic/*.txt
+!data/csic/PUT_FILES_HERE.txt
+data/httpparams/*.csv
