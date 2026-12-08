@@ -1,0 +1,1 @@
+Place normalTrafficTraining.txt, normalTrafficTest.txt and anomalousTrafficTest.txt here. See MANUAL, step 3.
